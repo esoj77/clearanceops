@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Generated demo outputs
+outputs/
+
+# Local notes
+.DS_Store
+.env

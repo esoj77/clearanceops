@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Federal AI governance expectations are becoming procurement and compliance issues",
+    "labels": ["ai-governance", "proposal-capture", "compliance-evidence"],
+    "why_it_matters": "Federal agencies are increasingly expected to document AI use, governance, risk management, privacy, security controls, and human oversight. Contractors building or operating AI-enabled systems should expect more questions in proposals, security documentation, and authorization packages.",
+    "who_cares": "GovCon cyber leads, ATO teams, proposal/capture teams, AI product teams, compliance managers, and contractors supporting DHS, DoD, and civilian agencies.",
+    "recommended_action": "Prepare standard language for AI system governance, model/data risk, human oversight, audit logging, privacy, and security control inheritance. Review whether SSPs, proposal boilerplate, and customer responses describe AI-enabled workflows accurately.",
+    "customer_takeaway": "Treat AI governance as part of the compliance evidence package, not just a product feature.",
+    "sources": ["OMB AI guidance", "NIST AI RMF", "Agency AI governance pages", "Relevant RFI/RFP language"]
+  },
+  {
+    "title": "FedRAMP and cloud security changes continue to affect contractor delivery timelines",
+    "labels": ["cloud-fedramp", "ato-rmf", "proposal-capture"],
+    "why_it_matters": "Changes in FedRAMP expectations, cloud authorization paths, continuous monitoring, and agency cloud security practices can affect proposal feasibility, delivery schedules, and customer risk acceptance.",
+    "who_cares": "Cloud service providers, SaaS vendors selling into government, system integrators, ISSOs/ISSMs, and capture teams.",
+    "recommended_action": "Maintain an updated mapping of cloud service dependencies, authorization status, inherited controls, and customer-specific risk acceptance assumptions. Review proposal language for unsupported FedRAMP claims.",
+    "customer_takeaway": "Do not wait until proposal submission or ATO package review to reconcile cloud compliance assumptions.",
+    "sources": ["FedRAMP updates", "Agency cloud security guidance", "Federal Register or GSA notices"]
+  },
+  {
+    "title": "Routine vulnerability noise should be separated from contractor-impacting policy signals",
+    "labels": ["customer-reporting", "leadership-brief", "compliance-evidence"],
+    "why_it_matters": "Cyber teams can lose time reacting to every CVE/KEV item. For contractors, the higher-value question is whether a signal changes contractual expectations, reporting timelines, evidence requirements, operating procedures, or customer briefings.",
+    "who_cares": "SOC managers, vulnerability managers, compliance leads, contract delivery teams, and cyber program managers.",
+    "recommended_action": "Create a triage path that separates operational vulnerability response from contract/compliance implications. Use labels for patch now, customer reporting, ATO evidence, proposal language, and leadership brief.",
+    "customer_takeaway": "Not every alert belongs in an executive or contract-impact brief. ClearanceOps filters for business and compliance consequences.",
+    "sources": ["CISA KEV catalog where relevant", "Binding Operational Directives where relevant", "Agency-specific reporting instructions"]
+  }
+]
